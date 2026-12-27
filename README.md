@@ -25,6 +25,16 @@ https://nyc-airbnb-room-type-predictor-1-rvaf.onrender.com
 
 ## 🛠️ Technologies Used
 
+## 📊 Dataset
+
+The dataset used in this project is **New York City Airbnb Open Data (2019)**, obtained from Kaggle.
+
+- **Dataset Source:** [Kaggle – New York City Airbnb Open Data](https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data)
+- **Dataset File:** `AB_NYC_2019.csv`
+- **Format:** CSV
+
+The dataset was used for data preprocessing, exploratory data analysis (EDA), feature engineering, and room type classification.
+
 ### Programming Language
 - Python
 - HTML
